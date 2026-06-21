@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Lequt Watch Party</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <main class="main">
+
+    <div id="camera" class="camera">
+      <iframe
+        src="https://player.kick.com/lequt?autoplay=true&amp;muted=true"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+
+      <div id="cameraDrag" class="camera-drag"></div>
+      <div id="cameraResize" class="camera-resize"></div>
+    </div>
+
+    <section class="screen">
+      <div id="player" class="player">
+        <div class="empty">Brak filmu</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h1>LEQUT WATCH PARTY</h1>
+        <span id="queueCount">0 w kolejce</span>
+      </div>
+
+      <div id="adminLogin" class="admin-login">
+        <input id="adminPassword" type="password" placeholder="Hasło admina">
+        <button id="loginBtn">Zaloguj</button>
+      </div>
+
+      <div id="adminControls" class="controls hidden">
+        <input id="urlInput" type="text" placeholder="Wklej link YouTube / Vimeo / Streamable / Kick / mp4">
+        <button id="addBtn">Dodaj</button>
+        <button id="playBtn">Play</button>
+        <button id="pauseBtn">Pauza</button>
+        <button id="nextBtn">Następny</button>
+        <button id="clearBtn">Wyczyść</button>
+        <button id="toggleCamBtn">Kamerka</button>
+        <button id="logoutBtn">Wyloguj</button>
+      </div>
+
+      <div id="playlist" class="playlist"></div>
+    </section>
+
+  </main>
+
+  <aside class="chat">
+    <iframe src="https://kick.com/popout/lequt/chat"></iframe>
+  </aside>
+
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
